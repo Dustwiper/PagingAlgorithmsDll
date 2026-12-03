@@ -71,13 +71,14 @@ target_link_libraries(Paging_Algorithm_DLL
 
 # Нахождение установленного DOXYGEN
 find_package(Doxygen)
+include(FetchContent) 
 
 # Добавление команды сборки документации
 if(Doxygen_FOUND)
 
 # Модуль загрузки зависимостей CMake
 cmake_policy(SET CMP0168 NEW)
-include(FetchContent) 
+
 
 FetchContent_Declare(
     doxygen-awesome-css
@@ -140,22 +141,22 @@ if(BUILD_TESTING)
     FetchContent_MakeAvailable(googletest)
 
     # Создание цели 
-    add_executable(dll_tests
-        tests/FIFO_tests.cpp
-        tests/LRU_tests.cpp
+    add_executable(Core_Tests
+        tests/paging_core_tests/FIFO_tests.cpp
+        tests/paging_core_tests/LRU_tests.cpp
     )
 
-    target_include_directories(dll_tests
+    target_include_directories(Core_Tests
         PRIVATE
-           "${CMAKE_SOURCE_DIR}/tests"
+           "${CMAKE_SOURCE_DIR}/tests/paging_core_tests"
     )
 
-    target_link_libraries(dll_tests
+    target_link_libraries(Core_Tests
         PRIVATE
             PagingCore
             GTest::gtest_main)
 
     # Регистрация тестов
     include(GoogleTest)
-    gtest_discover_tests(dll_tests)
+    gtest_discover_tests(Core_Tests)
 endif()
