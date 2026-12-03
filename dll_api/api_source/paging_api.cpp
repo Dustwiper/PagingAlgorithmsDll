@@ -144,7 +144,7 @@ namespace {
         return result.release();
     }  
 
-    PAGING_API PagingStatus executeSimulation(const paging::PagingAlgorithm& algorithm, 
+    PagingStatus executeSimulation(const paging::PagingAlgorithm& algorithm, 
                                 const SimulationInput* inputData, 
                                 SimulationOutput** result){
 

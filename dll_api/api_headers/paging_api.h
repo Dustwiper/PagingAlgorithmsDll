@@ -18,9 +18,6 @@ PAGING_API int runLRU(const SimulationInput* inputData, SimulationOutput** resul
 
 PAGING_API void freeSimulationOutput(SimulationOutput* result);
 
-PAGING_API PagingStatus executeSimulation(const paging::PagingAlgorithm& algorithm, 
-                                const SimulationInput* inputData, 
-                                SimulationOutput** result);
 
 #ifdef __cplusplus
     }
