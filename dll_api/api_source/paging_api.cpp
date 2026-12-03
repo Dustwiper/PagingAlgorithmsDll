@@ -4,9 +4,11 @@
 
 #include "paging_api.h"
 #include "simulation_data.hpp"
+#include "paging_algorithm.hpp"
+#include "simulation_limits.h"
+#include "initialization_error.hpp"
 #include "FIFO.hpp"
 #include "LRU.hpp"
-#include "simulation_limits.h"
 
 // Anonymous namespace 
 
@@ -19,6 +21,10 @@ namespace {
             return PAGING_NULL_POINTER;
         }
 
+        if (inputData->m_memoryFrames == 0) {
+            return PAGING_ZERO_MEMORY_FRAMES;
+        }
+
         if (inputData->m_initialPagesNumber > inputData->m_memoryFrames){
             return PAGING_EXCEEDED_MEMORY;
         }
@@ -29,11 +35,6 @@ namespace {
                 return PAGING_NULL_POINTER;
             }
         }
-
-        if (inputData->m_memoryFrames == 0) {
-            return PAGING_ZERO_MEMORY_FRAMES;
-        }
-
 
         if(inputData->m_memoryFrames > paging::limits::MAX_MEMORY_FRAMES){
             return PAGING_MEMORY_LIMIT_EXCEEDED;
@@ -142,9 +143,61 @@ namespace {
         // Передаём владение вызывающему коду
         return result.release();
     }  
+
+    PAGING_API PagingStatus executeSimulation(const paging::PagingAlgorithm& algorithm, 
+                                const SimulationInput* inputData, 
+                                SimulationOutput** result){
+
+     if(result == nullptr){
+        return PAGING_NULL_POINTER;
+    }
+
+    *result = nullptr;
+
+
+    PagingStatus status = validateInput(inputData);
+    if (status != PAGING_SUCCESS){
+        return status;
+    }
+
+
+    try{
+
+    paging::SimulationData data = convertData(*inputData);
+    std::vector<paging::SimulationResult> history = algorithm.runSimulation(data);
+    *result = convertOutput(history);
+
+    } catch(const paging::DuplicatesError&){
+        return PAGING_DUPLICATE_PAGES;
+
+    } catch (const std::bad_alloc&){
+        return PAGING_ALLOCATION_ERROR;
+
+    } catch(...){
+        return PAGING_INTERNAL_ERROR;
+    }
+
+
+    return PAGING_SUCCESS;
+}
 }
 
+
 // Реализация публичных функций
+
+PAGING_API int runFifo(const SimulationInput *inputData, SimulationOutput **result){    
+    
+    paging::FIFO fifo;
+
+    return executeSimulation(fifo, inputData, result);
+}
+
+PAGING_API int runLRU(const SimulationInput *inputData, SimulationOutput **result){
+
+    paging::LRU lru;
+
+    return executeSimulation(lru, inputData, result);
+}
 
 /* Реализация функции освобождения памяти для всей структуры выходных данных*/
 PAGING_API void freeSimulationOutput(SimulationOutput* result){
@@ -164,28 +217,8 @@ PAGING_API void freeSimulationOutput(SimulationOutput* result){
     delete result;
 }
 
-/* Вызов функции для алгоритма fifo из ядра библиотеки и обработка результата*/
-PAGING_API int runFifo(const SimulationInput* inputData, SimulationOutput** result){
-    if(result == nullptr){
-        return PAGING_NULL_POINTER;
-    }
-
-    *result = nullptr;
 
 
-    PagingStatus status = validateInput(inputData);
-   if (status != PAGING_SUCCESS){
-        return status;
-    }
 
-    paging::SimulationData data = convertData(*inputData);
 
-    paging::FIFO fifo;
-
-    std::vector<paging::SimulationResult> history = fifo.runSimulation(data);
-
-    *result = convertOutput(history);
-
-    return PAGING_SUCCESS;
-}
 
