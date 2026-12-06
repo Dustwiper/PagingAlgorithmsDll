@@ -166,6 +166,10 @@ if(BUILD_TESTING)
     # Регистрация тестов
     include(GoogleTest)
     gtest_discover_tests(Core_Tests)
+
+    ### Google-тесты для API ##
+    add_subdirectory(tests/paging_api_tests)
+    
 endif()
 
 ### Программные C-тесты ###
