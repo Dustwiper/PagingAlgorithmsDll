@@ -40,7 +40,14 @@ set_target_properties(PagingCore
 
 ### Динамическая библиотека ###
 
-add_library(Paging_Algorithm_lib SHARED)
+add_library(Paging_Algorithm_lib SHARED
+    dll_api/api_source/paging_api.cpp)
+
+target_include_directories(Paging_Algorithm_lib
+    PUBLIC
+        ${CMAKE_SOURCE_DIR}/dll_api/api_headers
+
+)
 
 # Использование уже прописанных путей от вычисительного модуля для библиотеки
 target_link_libraries(Paging_Algorithm_lib
@@ -57,12 +64,12 @@ set_target_properties(Paging_Algorithm_lib
 ### Консольное приложение ###
 
 # Создание цели для консольного приложения
-add_executable(Paging_Algorithm_DLL
+add_executable(Paging_Algorithm_Konsole
     source/main.cpp
     source/output_handler.cpp
 )
 
-target_link_libraries(Paging_Algorithm_DLL
+target_link_libraries(Paging_Algorithm_Konsole
     PRIVATE
         PagingCore
 )
