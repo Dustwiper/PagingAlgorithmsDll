@@ -11,12 +11,12 @@
 struct SimulationInput{
 
     const int* m_initialPages;
-    unsigned int m_initialPagesNumber;
+    unsigned int m_initialPagesNumber = 0;
 
     const int* m_queryLine;
-    unsigned int m_queryLineLength;
+    unsigned int m_queryLineLength = 0;
 
-    unsigned int m_memoryFrames;
+    unsigned int m_memoryFrames = 0;
 };
 
 #endif
