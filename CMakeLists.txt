@@ -167,3 +167,7 @@ if(BUILD_TESTING)
     include(GoogleTest)
     gtest_discover_tests(Core_Tests)
 endif()
+
+### Программные C-тесты ###
+
+add_subdirectory(tests/paging_api_demo)
