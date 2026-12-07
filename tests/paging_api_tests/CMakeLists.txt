@@ -11,4 +11,7 @@ target_link_libraries(paging_api_tests
         GTest::gtest_main
 )
 
-gtest_discover_tests(paging_api_tests)
+gtest_discover_tests(paging_api_tests
+    PROPERTIES
+        LABELS "api"
+)

@@ -12,7 +12,7 @@
     extern"C"{
 #endif
 
-PAGING_API int runFifo(const SimulationInput* inputData, SimulationOutput** result);
+PAGING_API int runFIFO(const SimulationInput* inputData, SimulationOutput** result);
 
 PAGING_API int runLRU(const SimulationInput* inputData, SimulationOutput** result);
 
