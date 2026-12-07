@@ -11,5 +11,8 @@ var annotated_dup =
       [ "SimulationData", "structpaging_1_1SimulationData.html", "structpaging_1_1SimulationData" ],
       [ "SimulationResult", "structpaging_1_1SimulationResult.html", "structpaging_1_1SimulationResult" ]
     ] ],
-    [ "OHandler", "classOHandler.html", "classOHandler" ]
+    [ "IterationOutput", "structIterationOutput.html", "structIterationOutput" ],
+    [ "OHandler", "classOHandler.html", "classOHandler" ],
+    [ "SimulationInput", "structSimulationInput.html", "structSimulationInput" ],
+    [ "SimulationOutput", "structSimulationOutput.html", "structSimulationOutput" ]
 ];

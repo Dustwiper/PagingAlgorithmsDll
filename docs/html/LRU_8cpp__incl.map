@@ -1,22 +1,21 @@
 <map id="/home/dust_wiper/Documents/C++/PagingAlgorithms/source/LRU.cpp" name="/home/dust_wiper/Documents/C++/PagingAlgorithms/source/LRU.cpp">
-<area shape="rect" id="Node000001" title=" " alt="" coords="84,5,305,67"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="9,342,71,370"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="157,70,122,105,79,152,40,207,11,267,8,283,10,298,23,328,18,329,5,300,3,282,5,266,35,204,75,149,118,102,160,65"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="257,115,341,143"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="229,65,275,104,270,105,229,70"/>
-<area shape="rect" id="Node000004" href="$LRU_8hpp.html" title=" " alt="" coords="157,115,232,143"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="196,65,197,100,192,98,194,70"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="181,342,243,370"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="233,139,275,159,295,172,313,189,326,208,334,225,341,266,345,281,341,295,324,315,304,329,259,348,257,343,301,325,321,311,336,293,339,281,336,267,329,226,322,210,309,192,292,177,272,163,233,145"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="250,266,326,294"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="231,141,264,160,279,173,290,190,299,221,297,252,292,250,293,221,286,192,275,177,261,164,231,146"/>
-<area shape="rect" id="Node000007" href="$paging__algorithm_8hpp.html" title=" " alt="" coords="113,191,276,218"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="196,141,197,176,192,174,194,146"/>
-<area shape="rect" id="Node000008" href="$simulation__data_8hpp.html" title=" " alt="" coords="20,266,175,294"/>
-<area shape="poly" id="edge12_Node000004_Node000008" title=" " alt="" coords="158,145,129,164,115,177,104,192,95,221,95,252,90,250,90,220,99,189,111,173,126,160,161,141"/>
-<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="198,217,211,327,206,326,194,220"/>
-<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="212,216,262,256,257,257,211,221"/>
-<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="175,221,128,259,125,255,179,217"/>
-<area shape="poly" id="edge11_Node000008_Node000002" title=" " alt="" coords="89,293,61,332,57,328,85,296"/>
-<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="119,292,181,333,176,334,117,297"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,227,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="28,342,89,370"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,70,64,116,48,156,39,189,29,267,28,280,29,293,44,328,39,329,24,295,22,280,24,266,34,188,43,155,59,114,92,65"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="74,115,158,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="117,65,119,100,113,99,115,70"/>
+<area shape="rect" id="Node000004" href="$LRU_8hpp.html" title=" " alt="" coords="196,115,271,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="155,65,207,104,202,106,155,70"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="301,342,363,370"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="272,139,310,158,327,172,341,189,354,225,356,262,351,298,343,329,340,325,346,297,350,262,348,226,336,192,324,176,307,162,272,144"/>
+<area shape="rect" id="Node000006" href="$paging__algorithm_8hpp.html" title=" " alt="" coords="164,191,327,218"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="237,141,243,176,238,175,234,146"/>
+<area shape="rect" id="Node000008" href="$simulation__data_8hpp.html" title=" " alt="" coords="39,266,193,294"/>
+<area shape="poly" id="edge11_Node000004_Node000008" title=" " alt="" coords="207,145,181,166,154,192,137,222,125,253,121,250,132,220,150,189,178,161,211,141"/>
+<area shape="poly" id="edge7_Node000006_Node000005" title=" " alt="" coords="263,216,288,238,309,265,323,296,330,328,325,326,318,298,304,268,284,241,262,222"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="218,266,294,294"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="249,217,254,252,249,250,246,221"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="220,220,153,261,151,256,224,217"/>
+<area shape="poly" id="edge10_Node000008_Node000002" title=" " alt="" coords="108,293,80,332,76,328,103,296"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="155,292,289,338,284,340,154,297"/>
 </map>

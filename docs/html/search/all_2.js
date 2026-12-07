@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['exceededmemoryerror_0',['ExceededMemoryError',['../classpaging_1_1ExceededMemoryError.html',1,'paging::ExceededMemoryError'],['../classpaging_1_1ExceededMemoryError.html#ab140000738db708ce56fe949b805dc76',1,'paging::ExceededMemoryError::ExceededMemoryError()']]],
-  ['executealgorithm_1',['executeAlgorithm',['../classpaging_1_1FIFO.html#ad1eb4b3b3bb274cdfd117e2583ee75cb',1,'paging::FIFO::executeAlgorithm()'],['../classpaging_1_1LRU.html#a95b3c8e64d87934843852ee310f0e490',1,'paging::LRU::executeAlgorithm()'],['../classpaging_1_1PagingAlgorithm.html#a320a54802bca9a4ce56dbd68acdb3c5e',1,'paging::PagingAlgorithm::executeAlgorithm()']]]
+  ['fifo_0',['FIFO',['../classpaging_1_1FIFO.html',1,'paging']]],
+  ['fifo_2ecpp_1',['FIFO.cpp',['../FIFO_8cpp.html',1,'']]],
+  ['fifo_2ehpp_2',['FIFO.hpp',['../FIFO_8hpp.html',1,'']]],
+  ['freesimulationoutput_3',['freeSimulationOutput',['../paging__api_8h.html#a12e5d25d688b743b3824151c48a768e4',1,'paging_api.h']]]
 ];

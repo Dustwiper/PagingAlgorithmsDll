@@ -26,7 +26,11 @@ var NAVTREE =
 [
   [ "Paging Algorithms Imitator", "index.html", [
     [ "Пространства имен", "namespaces.html", [
-      [ "Пространства имен", "namespaces.html", "namespaces_dup" ]
+      [ "Пространства имен", "namespaces.html", "namespaces_dup" ],
+      [ "Члены пространств имен", "namespacemembers.html", [
+        [ "Указатель", "namespacemembers.html", null ],
+        [ "Переменные", "namespacemembers_vars.html", null ]
+      ] ]
     ] ],
     [ "Классы", "annotated.html", [
       [ "Классы", "annotated.html", "annotated_dup" ],
@@ -43,6 +47,9 @@ var NAVTREE =
       [ "Список членов всех файлов", "globals.html", [
         [ "Указатель", "globals.html", null ],
         [ "Функции", "globals_func.html", null ],
+        [ "Определения типов", "globals_type.html", null ],
+        [ "Перечисления", "globals_enum.html", null ],
+        [ "Элементы перечислений", "globals_eval.html", null ],
         [ "Макросы", "globals_defs.html", null ]
       ] ]
     ] ]
@@ -51,7 +58,7 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"API_8hpp.html"
+"FIFO_8cpp.html"
 ];
 
 var SYNCONMSG = 'нажмите на выключить для синхронизации панелей';

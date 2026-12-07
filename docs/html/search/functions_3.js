@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['main_0',['main',['../main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main.cpp']]]
+  ['initializationerror_0',['InitializationError',['../classpaging_1_1InitializationError.html#a21a5e8db5bb39c5a26c861497e9f7425',1,'paging::InitializationError']]]
 ];

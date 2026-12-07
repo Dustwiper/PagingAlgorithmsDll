@@ -1,6 +1,23 @@
 var searchData=
 [
-  ['ohandler_0',['OHandler',['../classOHandler.html',1,'OHandler'],['../classOHandler.html#a74132e2be8b39f0de135897f052bbf35',1,'OHandler::OHandler()']]],
-  ['output_5fhandler_2ecpp_1',['output_handler.cpp',['../output__handler_8cpp.html',1,'']]],
-  ['output_5fhandler_2ehpp_2',['output_handler.hpp',['../output__handler_8hpp.html',1,'']]]
+  ['paging_0',['paging',['../namespacepaging.html',1,'']]],
+  ['paging_3a_3alimits_1',['limits',['../namespacepaging_1_1limits.html',1,'paging']]],
+  ['paging_5falgorithm_2ecpp_2',['paging_algorithm.cpp',['../paging__algorithm_8cpp.html',1,'']]],
+  ['paging_5falgorithm_2ehpp_3',['paging_algorithm.hpp',['../paging__algorithm_8hpp.html',1,'']]],
+  ['paging_5fallocation_5ferror_4',['PAGING_ALLOCATION_ERROR',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da97994c21a201ce43ef81bbf6dc6e22bc',1,'paging_status.h']]],
+  ['paging_5fapi_5',['PAGING_API',['../paging__export_8h.html#a10019d6484a1916712c434315d05ba8c',1,'paging_export.h']]],
+  ['paging_5fapi_2eh_6',['paging_api.h',['../paging__api_8h.html',1,'']]],
+  ['paging_5fduplicate_5fpages_7',['PAGING_DUPLICATE_PAGES',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da9ad901610293b873e8a065b6bff43b7d',1,'paging_status.h']]],
+  ['paging_5fexceeded_5fmemory_8',['PAGING_EXCEEDED_MEMORY',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da4ed92dcd8b3d1930624a752aa9e43f1f',1,'paging_status.h']]],
+  ['paging_5fexport_2eh_9',['paging_export.h',['../paging__export_8h.html',1,'']]],
+  ['paging_5finternal_5ferror_10',['PAGING_INTERNAL_ERROR',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da2fbdb1ace6d13620a1171b29cead3fca',1,'paging_status.h']]],
+  ['paging_5fmemory_5flimit_5fexceeded_11',['PAGING_MEMORY_LIMIT_EXCEEDED',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da671f2592863b68d1ff1b8e9c70e66bf9',1,'paging_status.h']]],
+  ['paging_5fnull_5fpointer_12',['PAGING_NULL_POINTER',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53dab63ea40ed6be46e7b68154829f738d30',1,'paging_status.h']]],
+  ['paging_5fquery_5flimit_5fexceeded_13',['PAGING_QUERY_LIMIT_EXCEEDED',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53daed8a16f42740ccaba22fc66851fb4111',1,'paging_status.h']]],
+  ['paging_5fstatus_2eh_14',['paging_status.h',['../paging__status_8h.html',1,'']]],
+  ['paging_5fsuccess_15',['PAGING_SUCCESS',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da5afea529d8216b6a791d97d966684fdb',1,'paging_status.h']]],
+  ['paging_5fzero_5fmemory_5fframes_16',['PAGING_ZERO_MEMORY_FRAMES',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53da9c0bd29431d2643cd400b9d380f9cb40',1,'paging_status.h']]],
+  ['pagingalgorithm_17',['PagingAlgorithm',['../classpaging_1_1PagingAlgorithm.html',1,'paging']]],
+  ['pagingstatus_18',['PagingStatus',['../paging__status_8h.html#aa0b4cc9260585af2f6048c84f0f7e53d',1,'PagingStatus:&#160;paging_status.h'],['../paging__status_8h.html#a51f3b3556e7f54dd4da69003ce8686f2',1,'PagingStatus:&#160;paging_status.h']]],
+  ['print_19',['print',['../output__handler_8cpp.html#aaa2481454165e7130d5b6e08ba1c4a35',1,'output_handler.cpp']]]
 ];

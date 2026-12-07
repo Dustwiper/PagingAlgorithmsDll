@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['fifo_2ecpp_0',['FIFO.cpp',['../FIFO_8cpp.html',1,'']]],
-  ['fifo_2ehpp_1',['FIFO.hpp',['../FIFO_8hpp.html',1,'']]]
+  ['initialization_5ferror_2ehpp_0',['initialization_error.hpp',['../initialization__error_8hpp.html',1,'']]]
 ];

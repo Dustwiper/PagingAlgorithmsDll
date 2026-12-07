@@ -7,7 +7,6 @@
 #include "LRU.hpp"
 #include "output_handler.hpp"
 #include "initialization_error.hpp"
-#include "paging_api.h"
 
 int main(){
     

@@ -121,7 +121,7 @@ $(function(){initNavTree('classpaging_1_1PagingAlgorithm.html','','classpaging_1
 Закрытые члены</h2></td></tr>
 <tr class="memitem:a320a54802bca9a4ce56dbd68acdb3c5e" id="r_a320a54802bca9a4ce56dbd68acdb3c5e"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; <a class="el" href="structpaging_1_1SimulationResult.html">SimulationResult</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a320a54802bca9a4ce56dbd68acdb3c5e">executeAlgorithm</a> (const <a class="el" href="structpaging_1_1SimulationData.html">SimulationData</a> &amp;parameters) const =0</td></tr>
 <tr class="memdesc:a320a54802bca9a4ce56dbd68acdb3c5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Выполняет моделирование алгоритма замещения страниц.  <br /></td></tr>
-<tr class="memitem:a6f6918635ded5eed3b239e4b44947134" id="r_a6f6918635ded5eed3b239e4b44947134"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f6918635ded5eed3b239e4b44947134">validateData</a> (const <a class="el" href="structpaging_1_1SimulationData.html">SimulationData</a> &amp;iputData) const</td></tr>
+<tr class="memitem:a6f6918635ded5eed3b239e4b44947134" id="r_a6f6918635ded5eed3b239e4b44947134"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f6918635ded5eed3b239e4b44947134">validateData</a> (const <a class="el" href="structpaging_1_1SimulationData.html">SimulationData</a> &amp;iputData) const</td></tr>
 <tr class="memdesc:a6f6918635ded5eed3b239e4b44947134"><td class="mdescLeft">&#160;</td><td class="mdescRight">Функция проверки исходных данных на соответсвие pre-условиям.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
@@ -219,9 +219,7 @@ parameters.initialMemoryState.size() &lt;= parameters.memorySlots.</dd></dl>
   </dd>
 </dl>
 <dl class="section return"><dt>Возвращает</dt><dd>Возвращает вектор структур, описывающие каждую итерацию алгоритма. </dd></dl>
-<dl class="section see"><dt>См. также</dt><dd>Context </dd>
-<dd>
-<a class="el" href="structpaging_1_1SimulationData.html" title="Структура, содержащая исходные данные для работы алгоритма.">SimulationData</a> </dd>
+<dl class="section see"><dt>См. также</dt><dd><a class="el" href="structpaging_1_1SimulationData.html" title="Структура, содержащая исходные данные для работы алгоритма.">SimulationData</a> </dd>
 <dd>
 <a class="el" href="structpaging_1_1SimulationResult.html" title="Структура, содержащая результат обработки очереди, а так же состояние памяти на одном шаге выполнения...">SimulationResult</a></dd></dl>
 <p>Шаблонный метод класса.</p>
@@ -247,7 +245,7 @@ parameters.initialMemoryState.size() &lt;= parameters.memorySlots.</dd></dl>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel private">private</span><span class="mlabel virtual">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

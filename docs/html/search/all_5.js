@@ -1,6 +1,22 @@
 var searchData=
 [
-  ['lru_0',['LRU',['../classpaging_1_1LRU.html',1,'paging']]],
-  ['lru_2ecpp_1',['LRU.cpp',['../LRU_8cpp.html',1,'']]],
-  ['lru_2ehpp_2',['LRU.hpp',['../LRU_8hpp.html',1,'']]]
+  ['m_5fcurrentmemorysize_0',['m_currentMemorySize',['../structIterationOutput.html#a50d22d2079abf5c6785d3b83f2ba0620',1,'IterationOutput']]],
+  ['m_5fcurrentmemorystate_1',['m_currentMemoryState',['../structIterationOutput.html#aa4863edd54d331e38d013cde06202ccf',1,'IterationOutput']]],
+  ['m_5finitialpages_2',['m_initialPages',['../structSimulationInput.html#ad10f79a78614394cd9c460b1fff1e978',1,'SimulationInput']]],
+  ['m_5finitialpagesnumber_3',['m_initialPagesNumber',['../structSimulationInput.html#a207787b6ad6f98a9d42c35dec76e920d',1,'SimulationInput']]],
+  ['m_5fispagefault_4',['m_isPageFault',['../structIterationOutput.html#a6137500312ab6aebdc98c76c9bf17e57',1,'IterationOutput']]],
+  ['m_5fiterationshistory_5',['m_iterationsHistory',['../structSimulationOutput.html#a2351e7e5a4d2e187268986b65ed00467',1,'SimulationOutput']]],
+  ['m_5fiterationshistorylength_6',['m_iterationsHistoryLength',['../structSimulationOutput.html#ae92ec7c60a97a0be3a80b7db9633a7fd',1,'SimulationOutput']]],
+  ['m_5fmemoryframes_7',['m_memoryFrames',['../structSimulationInput.html#adbf2157cf5963e18de6dae3ed2ad3eb6',1,'SimulationInput']]],
+  ['m_5fmessage_8',['m_message',['../classpaging_1_1InitializationError.html#ad28b320e69724479cebb32c9cae53b93',1,'paging::InitializationError']]],
+  ['m_5fnextpage_9',['m_nextPage',['../structIterationOutput.html#a8a7a06de085f440d07d44ef7f521cf38',1,'IterationOutput']]],
+  ['m_5fqueryline_10',['m_queryLine',['../structSimulationInput.html#a04678f055848bc06f4831945168579eb',1,'SimulationInput']]],
+  ['m_5fquerylinelength_11',['m_queryLineLength',['../structSimulationInput.html#a5317073e18fddbbf3a363244608a7853',1,'SimulationInput']]],
+  ['main_12',['main',['../main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main.cpp']]],
+  ['main_2ecpp_13',['main.cpp',['../main_8cpp.html',1,'']]],
+  ['max_5fmemory_5fframes_14',['MAX_MEMORY_FRAMES',['../namespacepaging_1_1limits.html#a3e4d2b23746f6285f48f2e714ee5a8c1',1,'paging::limits']]],
+  ['max_5fquery_5flength_15',['MAX_QUERY_LENGTH',['../namespacepaging_1_1limits.html#adce7d1bbc4cf3a616da15d4a6949e766',1,'paging::limits']]],
+  ['memoryqueue_16',['memoryQueue',['../structpaging_1_1SimulationData.html#a3b44f38f2590c70ed65d46e00ab31303',1,'paging::SimulationData']]],
+  ['memoryslots_17',['memorySlots',['../structpaging_1_1SimulationData.html#a73e9653869584793df277e04d7f2da18',1,'paging::SimulationData']]],
+  ['memorystate_18',['memoryState',['../structpaging_1_1SimulationResult.html#a8b7be7c77a881217fb25e7cbe6168512',1,'paging::SimulationResult']]]
 ];
