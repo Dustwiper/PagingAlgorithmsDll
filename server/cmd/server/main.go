@@ -4,6 +4,7 @@ import (
 	"fmt"
 
 	"github.com/Dustwiper/PagingAlgorithmsDll/server/internal/paging"
+	"github.com/Dustwiper/PagingAlgorithmsDll/server/internal/service"
 )
 
 func main() {
@@ -13,18 +14,17 @@ func main() {
 		MemoryFrames: 3,
 	}
 
-	fifoOutput, err := paging.RunFIFO(input)
-	if err != nil {
-		fmt.Println(err)
-		return
+	var result service.SimulationResult = service.Simulate(input)
+
+	if result.FIFO.Err == nil {
+		fmt.Println("FIFO: ", result.FIFO.Output)
+	} else {
+		fmt.Println(result.FIFO.Err)
 	}
 
-	lruOutput, err := paging.RunLRU(input)
-	if err != nil {
-		fmt.Println(err)
-		return
+	if result.LRU.Err == nil {
+		fmt.Println("LRU: ", result.LRU.Output)
+	} else {
+		fmt.Println(result.LRU.Err)
 	}
-
-	fmt.Println("FIFO:", fifoOutput)
-	fmt.Println("LRU:", lruOutput)
 }
