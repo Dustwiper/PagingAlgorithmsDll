@@ -20,42 +20,6 @@ const (
 	algorithmLRU
 )
 
-func CheckBinding() {
-	var input C.SimulationInput
-	var output *C.SimulationOutput
-
-	queryLine := []int{1, 2, 3, 1, 4, 1}
-	initialPages := []int{1, 1}
-
-	initialPagesPointer := convertToCArray(initialPages)
-	defer C.free(unsafe.Pointer(initialPagesPointer))
-
-	queryPointer := convertToCArray(queryLine)
-	defer C.free(unsafe.Pointer(queryPointer))
-
-	input.m_initialPages = initialPagesPointer
-	input.m_initialPagesNumber = C.uint(len(initialPages))
-
-	input.m_queryLine = queryPointer
-	input.m_queryLineLength = C.uint(len(queryLine))
-
-	input.m_memoryFrames = 2
-
-	status := C.runFIFO(&input, &output)
-
-	if err := convertStatusToError(status); err != nil {
-		fmt.Println("Simulation error:", err)
-		return
-	}
-
-	if output == nil {
-		fmt.Println("Simulation error:", ErrInternal)
-		return
-	}
-
-	defer C.freeSimulationOutput(output)
-}
-
 func convertToCArray(values []int) *C.int {
 
 	if len(values) == 0 {
