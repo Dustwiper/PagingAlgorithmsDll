@@ -1,30 +1,32 @@
 package main
 
 import (
-	"fmt"
+	"flag"
+	"log"
+	"net/http"
+	"time"
 
-	"github.com/Dustwiper/PagingAlgorithmsDll/server/internal/paging"
-	"github.com/Dustwiper/PagingAlgorithmsDll/server/internal/service"
+	"github.com/Dustwiper/PagingAlgorithmsDll/server/internal/transport"
 )
 
 func main() {
-	input := paging.SimulationInput{
-		InitialPages: []int{1, 2},
-		QueryLine:    []int{1, 2, 3, 1, 4, 1},
-		MemoryFrames: 3,
+	addr := flag.String("addr", "127.0.0.1:8080", "server address")
+	flag.Parse()
+
+	router := transport.NewRouter()
+
+	server := &http.Server{
+		Addr:              *addr,
+		Handler:           router,
+		ReadTimeout:       10 * time.Second,
+		ReadHeaderTimeout: 5 * time.Second,
+		WriteTimeout:      15 * time.Second,
+		IdleTimeout:       60 * time.Second,
 	}
 
-	var result service.SimulationResult = service.Simulate(input)
+	log.Printf("Server started on %s", server.Addr)
 
-	if result.FIFO.Err == nil {
-		fmt.Println("FIFO: ", result.FIFO.Output)
-	} else {
-		fmt.Println(result.FIFO.Err)
-	}
-
-	if result.LRU.Err == nil {
-		fmt.Println("LRU: ", result.LRU.Output)
-	} else {
-		fmt.Println(result.LRU.Err)
+	if err := server.ListenAndServe(); err != nil {
+		log.Fatal(err)
 	}
 }
