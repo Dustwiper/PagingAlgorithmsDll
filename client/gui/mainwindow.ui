@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>1180</width><height>790</height></rect></property>
+  <property name="minimumSize"><size><width>800</width><height>600</height></size></property>
+  <property name="windowTitle"><string>Моделирование алгоритмов FIFO и LRU</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing"><number>12</number></property>
+    <property name="leftMargin"><number>16</number></property><property name="rightMargin"><number>16</number></property>
+    <property name="topMargin"><number>12</number></property><property name="bottomMargin"><number>12</number></property>
+    <item><widget class="QLabel" name="heading"><property name="font"><font><pointsize>17</pointsize><bold>true</bold></font></property><property name="text"><string>Моделирование замещения страниц</string></property></widget></item>
+    <item><widget class="QGroupBox" name="connectionGroup"><property name="title"><string>Подключение к серверу</string></property><layout class="QHBoxLayout" name="connectionLayout">
+      <item><widget class="QLabel" name="addressLabel"><property name="text"><string>Адрес:</string></property></widget></item>
+      <item><widget class="QLabel" name="serverAddress"><property name="text"><string>127.0.0.1:8080</string></property><property name="textInteractionFlags"><set>Qt::TextSelectableByMouse</set></property></widget></item>
+      <item><spacer name="connectionSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer></item>
+      <item><widget class="QLabel" name="connectionStatus"><property name="text"><string>Не проверено</string></property></widget></item>
+      <item><widget class="QPushButton" name="checkButton"><property name="text"><string>Проверить</string></property></widget></item>
+      <item><widget class="QPushButton" name="settingsButton"><property name="text"><string>Настройки…</string></property></widget></item>
+    </layout></widget></item>
+    <item><widget class="QGroupBox" name="inputGroup"><property name="title"><string>Исходные данные</string></property><layout class="QFormLayout" name="inputLayout">
+     <item row="0" column="0"><widget class="QLabel" name="framesLabel"><property name="text"><string>Количество кадров (1–10):</string></property><property name="buddy"><cstring>framesSpin</cstring></property></widget></item>
+     <item row="0" column="1"><widget class="QSpinBox" name="framesSpin"><property name="minimum"><number>1</number></property><property name="maximum"><number>10</number></property><property name="value"><number>3</number></property></widget></item>
+     <item row="1" column="0"><widget class="QLabel" name="initialLabel"><property name="text"><string>Начальные страницы:</string></property><property name="buddy"><cstring>initialEdit</cstring></property></widget></item>
+     <item row="1" column="1"><widget class="QLineEdit" name="initialEdit"><property name="text"><string>1, 2</string></property><property name="placeholderText"><string>Пустое поле = пустая память</string></property><property name="maxLength"><number>1024</number></property></widget></item>
+     <item row="2" column="0"><widget class="QLabel" name="queryLabel"><property name="text"><string>Очередь запросов (до 30):</string></property><property name="buddy"><cstring>queryEdit</cstring></property></widget></item>
+     <item row="2" column="1"><widget class="QLineEdit" name="queryEdit"><property name="text"><string>1, 2, 3, 1, 4, 1</string></property><property name="placeholderText"><string>Например: 1, 2, 3, 1</string></property><property name="maxLength"><number>2048</number></property></widget></item>
+     <item row="3" column="1"><widget class="QLabel" name="inputHint"><property name="text"><string>Целые числа; разделители — пробелы, запятые или точки с запятой. Пустые массивы допустимы.</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+    </layout></widget></item>
+    <item><layout class="QHBoxLayout" name="runLayout">
+     <item><widget class="QPushButton" name="simulateButton"><property name="minimumSize"><size><width>260</width><height>36</height></size></property><property name="text"><string>Выполнить моделирование</string></property></widget></item>
+     <item><widget class="QProgressBar" name="progressBar"><property name="visible"><bool>false</bool></property><property name="minimum"><number>0</number></property><property name="maximum"><number>0</number></property><property name="textVisible"><bool>false</bool></property></widget></item>
+     <item><spacer name="runSpacer"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property></spacer></item>
+    </layout></item>
+    <item><layout class="QHBoxLayout" name="resultsLayout" stretch="1,1"><item><widget class="QGroupBox" name="fifoGroup"><property name="title"><string>FIFO</string></property><layout class="QVBoxLayout" name="fifoLayout">
+ <item><widget class="QLabel" name="fifoHint"><property name="text"><string>Порядок кадров памяти</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+ <item><widget class="QTableWidget" name="fifoTable"><property name="minimumSize"><size><width>250</width><height>250</height></size></property></widget></item>
+ <item><widget class="QLabel" name="fifoSummary"><property name="text"><string>Нет результатов</string></property><property name="wordWrap"><bool>true</bool></property><property name="minimumSize"><size><width>0</width><height>70</height></size></property><property name="textInteractionFlags"><set>Qt::TextSelectableByMouse</set></property></widget></item>
+ </layout></widget></item><item><widget class="QGroupBox" name="lruGroup"><property name="title"><string>LRU</string></property><layout class="QVBoxLayout" name="lruLayout">
+ <item><widget class="QLabel" name="lruHint"><property name="text"><string>Порядок от наименее к наиболее недавно использованной странице</string></property><property name="wordWrap"><bool>true</bool></property></widget></item>
+ <item><widget class="QTableWidget" name="lruTable"><property name="minimumSize"><size><width>250</width><height>250</height></size></property></widget></item>
+ <item><widget class="QLabel" name="lruSummary"><property name="text"><string>Нет результатов</string></property><property name="wordWrap"><bool>true</bool></property><property name="minimumSize"><size><width>0</width><height>70</height></size></property><property name="textInteractionFlags"><set>Qt::TextSelectableByMouse</set></property></widget></item>
+ </layout></widget></item></layout></item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <widget class="QMenu" name="menuFile"><property name="title"><string>Файл</string></property><addaction name="actionExit"/></widget>
+   <widget class="QMenu" name="menuConnection"><property name="title"><string>Подключение</string></property><addaction name="actionSettings"/></widget>
+   <widget class="QMenu" name="menuHelp"><property name="title"><string>Справка</string></property><addaction name="actionHelp"/></widget>
+   <addaction name="menuFile"/><addaction name="menuConnection"/><addaction name="menuHelp"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionExit"><property name="text"><string>Выход</string></property></action>
+  <action name="actionSettings"><property name="text"><string>Настройки подключения…</string></property></action>
+  <action name="actionHelp"><property name="text"><string>Как пользоваться программой</string></property></action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
