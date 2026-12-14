@@ -96,3 +96,9 @@ func handleSimulation(w http.ResponseWriter, r *http.Request) {
 	// Отправка ответа клиенту.
 	writeJSON(w, http.StatusOK, response)
 }
+
+func handleHealth(w http.ResponseWriter, r *http.Request) {
+	writeJSON(w, http.StatusOK, map[string]string{
+		"status": "ok",
+	})
+}
