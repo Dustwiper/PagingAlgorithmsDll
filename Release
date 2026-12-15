@@ -1,0 +1,16 @@
+Architectures: amd64
+Date: Tue, 15 Dec 2026 14:00:20 +0000
+Label: Paging Algorithms
+Origin: PagingAlgorithms
+MD5Sum:
+ 1fee85943f0565d128b09a07235ab858              947 Packages
+ 5f95efde22d5a0e3864ff05d49476a1f              609 Packages.gz
+SHA1:
+ cfe9b93112b87ca82c10a4f0a37fa0d63cdfffb3              947 Packages
+ 0831cd3a036059cac88eb74998de352146c96501              609 Packages.gz
+SHA256:
+ 379256afa368b59f8ec79eda7aab1b0b1993f092652d7aa569509f77b0b46607              947 Packages
+ c75c20df94d6a6daa2fcddc2574da226e1e9ce485a13cf8b105ea48a7fa51071              609 Packages.gz
+SHA512:
+ 2fcd61057e8b8db3759c5f64b509cb545a1a9aacd020c4336bef67a3661ee43fd0fb941cf8175f0647290a992031eb1aea896d640fee58d6a56d9ff59f145b68              947 Packages
+ 8defd0cd09b45f35ac3421cc0e21928b7f80d43318d2411b3fd73fd00ecb6aebd7afc2ff5677a2dbfccba13142ef9c0497bc56e874c8a1ac85ca2751c8b8ef98              609 Packages.gz

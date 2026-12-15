@@ -1,0 +1,17 @@
+Package: paging-algorithms
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: education
+Maintainer: PagingAlgorithms maintainer <maintainer@localhost>
+Installed-Size: 8473
+Depends: libqt6gui6, libqt6waylandclient6, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.7.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1)
+Filename: pool/paging-algorithms_1.0.0_amd64.deb
+Size: 4661678
+MD5sum: 59c0f92746d5b572f4bbf0e9cf0c77e8
+SHA1: e158371370950225f5a649c433f373c222a09807
+SHA256: 7835f5df21cf7cd795fa182d45168996147315f06c76b16a71da144a85c887f3
+SHA512: 0d30decbaa55cbe51003ce3896d35655632b60dab2b4e5cca3570afae0b41dee33e2838258ae9a6355d1f91b2e0c029e0e1940da33c905bf6e8cda11561395df
+Description: FIFO and LRU page replacement simulator
+ Educational client-server simulator of page replacement algorithms. Includes a Qt desktop client, a Go HTTP server and a C++ shared library.
+
