@@ -1,0 +1,232 @@
+{
+  "input": {
+    "initialPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "queryLine": [
+      1,
+      11,
+      2,
+      12,
+      1
+    ],
+    "memoryFrames": 10
+  },
+  "expected": {
+    "fifo": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 11,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              11,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 2,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              11,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 12,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              11,
+              12,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 1,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              11,
+              12,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    },
+    "lru": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              1
+            ],
+            "nextPage": 11,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              1,
+              11
+            ],
+            "nextPage": 2,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              1,
+              11,
+              2
+            ],
+            "nextPage": 12,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              1,
+              11,
+              2,
+              12
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              2,
+              12,
+              1
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    }
+  }
+}

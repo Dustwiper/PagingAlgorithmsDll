@@ -1,0 +1,153 @@
+{
+  "input": {
+    "initialPages": [
+      1,
+      2
+    ],
+    "queryLine": [
+      1,
+      2,
+      3,
+      1,
+      4,
+      1
+    ],
+    "memoryFrames": 3
+  },
+  "expected": {
+    "fifo": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              1,
+              2
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2
+            ],
+            "nextPage": 2,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2
+            ],
+            "nextPage": 3,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3
+            ],
+            "nextPage": 4,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              4,
+              2,
+              3
+            ],
+            "nextPage": 1,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              4,
+              1,
+              3
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    },
+    "lru": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              1,
+              2
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              2,
+              1
+            ],
+            "nextPage": 2,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2
+            ],
+            "nextPage": 3,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              1,
+              2,
+              3
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              2,
+              3,
+              1
+            ],
+            "nextPage": 4,
+            "isPageFault": true
+          },
+          {
+            "currentMemoryState": [
+              3,
+              1,
+              4
+            ],
+            "nextPage": 1,
+            "isPageFault": false
+          },
+          {
+            "currentMemoryState": [
+              3,
+              4,
+              1
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    }
+  }
+}

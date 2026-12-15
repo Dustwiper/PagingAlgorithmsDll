@@ -1,0 +1,42 @@
+{
+  "input": {
+    "initialPages": [
+      5,
+      6
+    ],
+    "queryLine": [],
+    "memoryFrames": 3
+  },
+  "expected": {
+    "fifo": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              5,
+              6
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    },
+    "lru": {
+      "output": {
+        "iterationsHistory": [
+          {
+            "currentMemoryState": [
+              5,
+              6
+            ],
+            "nextPage": 0,
+            "isPageFault": false
+          }
+        ]
+      },
+      "error": null
+    }
+  }
+}
