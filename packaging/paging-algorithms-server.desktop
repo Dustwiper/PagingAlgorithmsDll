@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Paging Algorithms Server
+Name[ru]=Сервер FIFO и LRU
+Comment=Start the local HTTP server; press Ctrl+C to stop
+Comment[ru]=Запуск локального HTTP-сервера; Ctrl+C для остановки
+Exec=paging-server -addr 127.0.0.1:8080
+Icon=paging-algorithms
+Terminal=true
+Categories=Education;Science;ComputerScience;

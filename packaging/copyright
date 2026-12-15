@@ -1,0 +1,9 @@
+PagingAlgorithmsDll — educational project
+Source: https://github.com/Dustwiper/PagingAlgorithmsDll
+
+The upstream project did not contain a LICENSE file at the time of packaging.
+No additional license or permission to redistribute the original source code
+is asserted by this package configuration. For redistribution beyond the
+course project, confirm the applicable rights with the copyright holder.
+Qt and system libraries are not bundled; they are installed separately via APT
+and retain their respective licenses.

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Paging Algorithms
+Name[ru]=Моделирование FIFO и LRU
+Comment=Page replacement simulator (client)
+Comment[ru]=Графический клиент моделирования замещения страниц
+Exec=paging-client
+Icon=paging-algorithms
+Terminal=false
+Categories=Education;Science;ComputerScience;
